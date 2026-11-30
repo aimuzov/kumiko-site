@@ -1,5 +1,13 @@
 # Changelog
 
+## [1.6.3](https://github.com/aimuzov/kumiko-site/compare/v1.6.2...v1.6.3) (2026-11-30)
+
+
+### Bug Fixes
+
+* **deps:** update astro and svelte ([#37](https://github.com/aimuzov/kumiko-site/issues/37)) ([bef1cc6](https://github.com/aimuzov/kumiko-site/commit/bef1cc60280e0564f70b829a4e5028f99f3928f8))
+* **deps:** update dependency svelte to v5.59.2 ([#41](https://github.com/aimuzov/kumiko-site/issues/41)) ([e8b2a2c](https://github.com/aimuzov/kumiko-site/commit/e8b2a2c02259a9d75ff964b6bcf5e51ab1575029))
+
 ## [1.6.2](https://github.com/aimuzov/kumiko-site/compare/v1.6.1...v1.6.2) (2026-10-28)
 
 
