@@ -33,10 +33,10 @@
 		"@aimuzov/infra-site-kit": "github:aimuzov/infra-site-kit#661bf5760d9fda3c0ba6bd35ddb4cbb4537aa929",
 		"@astrojs/check": "0.9.12",
 		"@playwright/test": "1.65.1",
-		"@types/node": "26.6.11",
+		"@types/node": "26.6.12",
 		"lucide-static": "1.61.0",
-		"oxlint": "1.95.0",
-		"prettier": "3.10.1",
+		"oxlint": "1.99.0",
+		"prettier": "3.10.3",
 		"stylelint": "17.16.0",
 		"svelte-check": "4.7.8",
 		"typescript": "6.0.3"
